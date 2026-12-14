@@ -1,38 +1,13 @@
-/* Бесшовный плиточный фон из Wood1_diff.png */
-/* Положите wood-seamless-512.jpg рядом с CSS или укажите свой путь */
-
 :root {
   --bg-tile: url("wood-seamless-512.jpg");
-  --bg-fallback: #cfc0bc; /* средний тон дерева */
+  --bg-fallback: #cfc0bc; 
 }
 
-/* Вариант 1: плиткой на весь сайт (ваш выбор) */
+
 body {
   background-color: var(--bg-fallback);
   background-image: var(--bg-tile);
   background-repeat: repeat;
-  background-size: 512px 512px; /* для ретины используйте 1024px файл */
+  background-size: 512px 512px;
   background-attachment: scroll;
-}
-
-/* Вариант 2: более крупная плитка (менее заметно повторение) */
-/*
-body.large-tile {
-  background-image: url("wood-seamless-1024.jpg");
-  background-size: 1024px 1024px;
-}
-*/
-
-/* Важно для читаемости текста на дереве: подложка под контент */
-.content-card {
-  background: rgba(255, 255, 255, 0.82);
-  backdrop-filter: blur(2px);
-  border-radius: 16px;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
-}
-
-/* Тёмная тема поверх дерева (альтернатива) */
-.dark-overlay {
-  background: rgba(30, 20, 18, 0.55);
-  color: #fff;
 }
