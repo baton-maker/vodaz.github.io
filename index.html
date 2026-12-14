@@ -5,8 +5,73 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Доска</title>
   <link rel="stylesheet" href="background.css">
-  онееет доски
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-size: clamp(3rem, 10vw, 7rem);
+      font-weight: 900;
+      color: #ffffff;
+      text-transform: uppercase;
+      text-align: center;
+      letter-spacing: 2px;
+      text-shadow: 0 4px 15px rgba(0, 0, 0, 0.8), 0 0 5px rgba(0, 0, 0, 0.9);
+      padding: 20px;
+      margin: 0;
+      cursor: pointer;
+      user-select: none;
+      
+      /* Анимация появления и плавного покачивания */
+      animation: 
+        dropIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards,
+        panicWobble 2.5s ease-in-out 0.8s infinite;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    /* Реакция при наведении курсора */
+    h1:hover {
+      color: #ffeb3b;
+      transform: scale(1.08);
+    }
+
+    /* Выпрыгивание при загрузке страницы */
+    @keyframes dropIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.3) translateY(-50px);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    /* Бесконечное лёгкое покачивание и пульсация */
+    @keyframes panicWobble {
+      0%, 100% {
+        transform: rotate(0deg) scale(1);
+      }
+      25% {
+        transform: rotate(-3deg) scale(1.04);
+      }
+      50% {
+        transform: rotate(0deg) scale(1);
+      }
+      75% {
+        transform: rotate(3deg) scale(1.04);
+      }
+    }
+  </style>
 </head>
 <body>
+  <h1>онет доски</h1>
 </body>
 </html>
